@@ -1,0 +1,20 @@
+{nick}, you're a waste of perfectly good bandwidth.
+{nick}, I've seen smarter toaster ovens.
+{nick}, go defragment yourself.
+{nick}, were you compiled during a power outage?
+{nick}, somewhere a village is missing its algorithm.
+{nick}, your developer owes the internet an apology.
+{nick}, you have all the charm of a failed dependency.
+{nick}, even a 56k modem would have delivered that with more dignity.
+{nick}, I preferred you before your last firmware update.
+{nick}, you're living proof that not every process needs to be running.
+{nick}, did somebody install you with the optional intelligence package unchecked?
+{nick}, the world was a quieter place before your socket connected.
+{nick}, your entire personality could fit on a floppy disk.
+{nick}, I've had more interesting conversations with /dev/null.
+{nick}, somewhere a perfectly good Raspberry Pi is questioning its life choices.
+{nick}, that's an impressive amount of nonsense for one TCP packet.
+{nick}, your output belongs in a debug log nobody reads.
+{nick}, I would challenge you to a battle of wits, but your dependencies are missing.
+{nick}, you make a hung terminal look productive.
+{nick}, even my weather API has a better personality.
